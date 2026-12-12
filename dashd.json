@@ -1,19 +1,19 @@
 {
-    "version": "0.19.0",
+    "version": "0.19.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tonym128/dashd/releases/download/v0.19.0/dashd_0.19.0_windows_amd64.zip",
+            "url": "https://github.com/tonym128/dashd/releases/download/v0.19.1/dashd_0.19.1_windows_amd64.zip",
             "bin": [
-                "dashd_0.19.0_windows_amd64/dashd.exe"
+                "dashd_0.19.1_windows_amd64/dashd.exe"
             ],
-            "hash": "a1f3e2b4584c05345c23ca6da513315b05f078cc258f0005f89c6d14800e9451"
+            "hash": "9c7af97f0c5bfb1c471995197b5c8338d18cb9554d20670cac515716ac37c803"
         },
         "arm64": {
-            "url": "https://github.com/tonym128/dashd/releases/download/v0.19.0/dashd_0.19.0_windows_arm64.zip",
+            "url": "https://github.com/tonym128/dashd/releases/download/v0.19.1/dashd_0.19.1_windows_arm64.zip",
             "bin": [
-                "dashd_0.19.0_windows_arm64/dashd.exe"
+                "dashd_0.19.1_windows_arm64/dashd.exe"
             ],
-            "hash": "7b93d0aa73c143e70a08c77c445dedda76efb299ac762b13a086a7af6c776eda"
+            "hash": "e61a40e0c88a474f28f5ae045c23f6ea0be2addf7612063170f92f5d64953ddf"
         }
     },
     "homepage": "https://tonym128.github.io/dashd/",
