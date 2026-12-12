@@ -1,0 +1,22 @@
+{
+    "version": "0.19.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/tonym128/dashd/releases/download/v0.19.0/dashd_0.19.0_windows_amd64.zip",
+            "bin": [
+                "dashd_0.19.0_windows_amd64/dashd.exe"
+            ],
+            "hash": "a1f3e2b4584c05345c23ca6da513315b05f078cc258f0005f89c6d14800e9451"
+        },
+        "arm64": {
+            "url": "https://github.com/tonym128/dashd/releases/download/v0.19.0/dashd_0.19.0_windows_arm64.zip",
+            "bin": [
+                "dashd_0.19.0_windows_arm64/dashd.exe"
+            ],
+            "hash": "7b93d0aa73c143e70a08c77c445dedda76efb299ac762b13a086a7af6c776eda"
+        }
+    },
+    "homepage": "https://tonym128.github.io/dashd/",
+    "license": "MIT",
+    "description": "Self-hosted dashboard of what your coding agents cost."
+}
